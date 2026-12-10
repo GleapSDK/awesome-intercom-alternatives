@@ -63,6 +63,7 @@ Product | What the base plan covers | Limits and additional charges
 --- | --- | ---
 [Bugasura](https://bugasura.io) | Unlimited users and projects per workspace | Enterprise add-ons
 [Chatbase](https://www.chatbase.co) | Workspace tier with included message credits | Extra message credits
+[ChatMox](https://chatmox.com/pricing) | Workspace tiers with included AI messages and team seats | Message and seat allowances vary by plan; Growth includes live-agent handoff
 [Crisp](https://crisp.chat) | Workspace with included seats and AI credits | Seats beyond the included pack
 [Gleap](https://www.gleap.ai) | Unlimited seats and projects from Team | Starter includes one seat and one project; AI usage is separate ([pricing](https://www.gleap.ai/pricing))
 [tawk.to](https://www.tawk.to) | Chat, ticketing and knowledge base for free | Branding removal and AI Assist add-ons
