@@ -32,6 +32,7 @@ Product | Open source | Free plan | AI agent | Mobile SDKs | Session replay | Bu
 [Intercom](https://www.intercom.com) (reference) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | Per seat, plus $0.99 per Fin resolution
 [Chaport](https://www.chaport.com) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | Per seat
 [Chatwoot](https://www.chatwoot.com) | ✅ MIT | ✅ | ✅ | ➖ React Native and Flutter only | ❌ | ❌ | ❌ | Per agent, plus AI credits
+[FeedLog](https://feedlog.ai) | MIT | ✅ | ✅ | ❌ | AI support agent and shared inbox with a feedback-to-roadmap-to-changelog workflow.
 [Crisp](https://crisp.chat) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | Flat per workspace, extra seats
 [Customerly](https://www.customerly.io) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | Per seat, plus per AI conversation
 [Freshchat](https://www.freshworks.com/live-chat-software/) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | Per agent, plus per AI session
