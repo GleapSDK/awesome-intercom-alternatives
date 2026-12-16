@@ -38,6 +38,7 @@ Product | Open source | Free plan | AI agent | Mobile SDKs | Session replay | Bu
 [Front](https://front.com) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | Per seat, plus per AI resolution
 [Gleap](https://www.gleap.ai) | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | Base plan plus AI usage; unlimited seats from Team ([pricing](https://www.gleap.ai/pricing))
 [Gorgias](https://www.gorgias.com) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | Per ticket, plus per AI resolution
+[Kai](https://tellkai.com/pricing/) | ❌ | ➖ 14-day trial, not a free plan | ✅ | ❌ | ❌ | ❌ | ✅ | Flat tiers by conversation volume
 [Help Scout](https://www.helpscout.com) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | Per seat, plus per AI resolution
 [HelpCrunch](https://helpcrunch.com) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | Per seat, plus AI conversation packs
 [HubSpot Service Hub](https://www.hubspot.com/products/service) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | Per seat, plus AI credits
