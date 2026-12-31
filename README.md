@@ -49,6 +49,7 @@ Product | Open source | Free plan | AI agent | Mobile SDKs | Session replay | Bu
 [Olark](https://www.olark.com) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | Per seat, AI agent flat fee
 [Plain](https://www.plain.com) | ❌ | ❌ | ✅ | ➖ | ❌ | ❌ | ❌ | Per seat, plus AI usage
 [Pylon](https://usepylon.com) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | Per seat, AI agent add-on
+[QuatroChat](https://quatrochat.com) | ➖ | ✅ | ✅ | ➖ | ➖ | ➖ | ❌ | Free live chat; monthly AI plan plus top-ups
 [Smartsupp](https://www.smartsupp.com) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | Per seat, AI agent add-on
 [tawk.to](https://www.tawk.to) | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | Free core, paid add-ons
 [Tidio](https://www.tidio.com) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | Per conversation, plus Lyro AI usage
